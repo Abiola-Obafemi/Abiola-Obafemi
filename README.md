@@ -1,75 +1,28 @@
-<div align="center">
-
 # Abiola Obafemi
 
-### Building products that ship.
+I design and build small, useful software on my own, in public. Founder of ABØ Studios. Building from Ø.
 
-<a href="https://finish.abodev.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=850&color=58A6FF&center=true&vCenter=true&width=760&lines=React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Automation;Building+AB%C3%98+Studios;Turning+broken+builds+into+production-ready+products;Shipping+useful+software%2C+not+just+demos" alt="Typing animation" />
-</a>
+**Portfolio** [me.abodev.dev](https://me.abodev.dev) · **Studio** [abodev.dev](https://abodev.dev) · **Now** [scrollpot.xyz](https://scrollpot.xyz)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-me.abodev.dev-111827?style=for-the-badge)](https://me.abodev.dev)
-[![FINISH](https://img.shields.io/badge/FINISH-Live-111827?style=for-the-badge)](https://finish.abodev.dev)
+## Now
 
-</div>
+**[Scrollpot](https://scrollpot.xyz)** turns a cooking video into a recipe card you can cook from. Went live December 16, 2026, with an AI helper the next day.
 
----
+## Builds
 
-## What I build
+| | What it is | Link |
+|---|---|---|
+| Scrollpot | Paste a cooking video link, get a recipe card and a shopping list | [scrollpot.xyz](https://scrollpot.xyz) |
+| Morning Door | An Advent devotional for families, one door each morning | [morningdoor.xyz](https://morningdoor.xyz) |
+| Launch Kit | A ZIP for your coding agent: checks the idea, then makes the logo, preview, waitlist page and launch emails | [kit.abodev.dev](https://kit.abodev.dev) |
+| The Last Letter from Galicia | Scroll-driven 3D history, 1903, seven scenes built in code | [galicia.abodev.dev](https://galicia.abodev.dev) |
+| SweepSign | Customer handoffs for home cleaners. Next.js, Postgres, auth, tests | [repo](https://github.com/Abiola-Obafemi/sweepsign) |
+| FrameCritic | Local visual QA for AI-built web apps: captures a page, finds overflow, overlap and broken images, writes the fixes | [repo](https://github.com/Abiola-Obafemi/FrameCritic) |
 
-I build web products, automations, and production-focused software with a bias toward actually shipping.
+## How I build
 
-- **React / Next.js / TypeScript**
-- **Supabase / APIs / auth / webhooks**
-- **Automation and AI-assisted development**
-- **Production debugging, QA, and launch-readiness**
-- Building **ABØ Studios** and **FINISH**
+TypeScript, React and Next.js for the web, Expo for Android, Python for scripts and tools. I work with coding agents and check everything in a real browser before it ships.
 
-## Tech I use
+## Say hello
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,supabase,git,github,vscode&perline=10" alt="Technology icons" />
-</p>
-
-## Featured work
-
-### FINISH by ABØ Studios
-**AI got it built. FINISH gets it ready for users.**  
-Production rescue for AI-built and modern web apps: launch blockers, auth, Supabase, Stripe, deployments, responsive issues, and QA.
-
-**Live:** https://finish.abodev.dev
-
-### SweepSign
-Responsive SaaS for residential cleaning professionals to create a clear customer handoff after a job, with scope status, notes, photos, and next actions.
-
-**Repo:** https://github.com/Abiola-Obafemi/sweepsign
-
-### NightSignal
-A dark interactive signal observatory built with React, TypeScript, Vite, strict tooling, and automated tests.
-
-**Repo:** https://github.com/Abiola-Obafemi/nightsignal
-
----
-
-## Current focus
-
-- Shipping real products faster with coding agents
-- Building reliable production workflows around React / Next.js / Supabase
-- Turning recurring business problems into software and automation
-- Improving the quality gap between "AI-generated" and "ready for real users"
-
----
-
-## Contribution activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abiola-Obafemi/Abiola-Obafemi/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abiola-Obafemi/Abiola-Obafemi/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Abiola-Obafemi/Abiola-Obafemi/output/github-contribution-grid-snake.svg" />
-</picture>
-
-<div align="center">
-
-**Build → test → ship → improve.**
-
-</div>
+[hello@abodev.dev](mailto:hello@abodev.dev)
